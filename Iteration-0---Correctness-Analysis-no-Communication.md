@@ -6,6 +6,6 @@
 
 * For each defective part of the text, the application produces an annotation in the annotatedCollaborativeContentAnalysis file.
 
-** Implementation. **
+**Implementation.**
 
 * The application will be developed on top of Language Tool: https://www.languagetool.org
