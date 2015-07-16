@@ -3,3 +3,6 @@ This Wiki will list all the iterations of incremental development associated to 
 [Iteration 0 - Correctness Analysis no Communication](https://github.com/ISTI-FMT-LearnPAd/ContentAnalysisComponent/wiki/Iteration-0---Correctness-Analysis-no-Communication)
 
 [Iteration 1 - Correctness Analysis with Communication](https://github.com/ISTI-FMT-LearnPAd/ContentAnalysisComponent/wiki/Iteration-1---Correctness-Analysis-with-Communication)
+
+
+[Iteration 2 - Simplicity Analysis - Juridical-Jargon](https://github.com/ISTI-FMT-LearnPAd/ContentAnalysisComponent/wiki/Iteration-2---Simplicity---Juridical-Jargon)
