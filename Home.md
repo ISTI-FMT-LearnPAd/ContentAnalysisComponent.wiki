@@ -9,4 +9,4 @@ This Wiki will list all the iterations of incremental development associated to 
 
 Iteration 3 - Difficult Jargon and Unclear Acronym - DONE, See Deliverable 4.2
 
-Iteration 4 - Porting from GATE to Content Analysis Component
+[Iteration 4 - Porting from GATE to Content Analysis Component](prova)
