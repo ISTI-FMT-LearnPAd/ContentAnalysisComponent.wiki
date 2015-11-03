@@ -7,4 +7,6 @@ This Wiki will list all the iterations of incremental development associated to 
 
 [Iteration 2 - Simplicity Analysis - Juridical-Jargon](https://github.com/ISTI-FMT-LearnPAd/ContentAnalysisComponent/wiki/Iteration-2---Simplicity---Juridical-Jargon)
 
-Iteration 3 - Difficult Jargon and Unclear Acronym See Deliverable 4.2
+Iteration 3 - Difficult Jargon and Unclear Acronym - DONE, See Deliverable 4.2
+
+Iteration 4 - Porting from GATE to Content Analysis Component
