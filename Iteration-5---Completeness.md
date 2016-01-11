@@ -6,5 +6,6 @@
 
 * For each element of the template, the system checks: (1) the presence of the "template item" text (e.g., Headline, Motivation. ecc.), and (2) the presence of content text.  
 
-* If (1) && (2) == TRUE: the element of the NL template Number of Fields with content = Number of Fields with content + 1
-* else: Number of Fields with content = Number of Fields with content
+* If (1) && (2) == TRUE: 
+Number of Fields with content = Number of Fields with content + 1
+else: Number of Fields with content = Number of Fields with content
