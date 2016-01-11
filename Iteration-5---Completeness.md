@@ -1,4 +1,4 @@
-**Objective.** Developing a component that takes an collaborativecontentXML file as input, analyses the text in <ContentHTML> tag, and produces an annotatedCollaborativeContentAnalysis file as output, with errors associated to the Simplicity quality attribute.
+**Objective.** Developing a component that takes an collaborativecontentXML file as input, analyses the text in <ContentHTML> tag, and produces an annotatedCollaborativeContentAnalysis file as output, with errors associated to the Completeness quality attribute.
 
 **Behaviour.** 
 
