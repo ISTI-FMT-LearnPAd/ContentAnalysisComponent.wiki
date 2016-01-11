@@ -1,1 +1,0 @@
-GATE rules ported for Lexical and Syntactic ambiguity.
