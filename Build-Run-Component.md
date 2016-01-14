@@ -5,17 +5,20 @@
 
 ***To Build Component***
 
-* In main dir execute command:  `./build`
+* In main dir execute command:  `$./build`
 
 
 ***To Run Component***
 
-`cd out`
-`chmod +x start`
-`chmod +x stop`
-`./start`
+`$cd out`
+
+`$chmod +x start` only one time after build
+
+`$./start`
 
 
 ***To Stop Component***
 
-`./stop`
+`$chmod +x stop` only one time after build
+
+`$./stop`
