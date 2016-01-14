@@ -5,7 +5,8 @@
 
 ***To Build Component***
 
-* In main dir execute command:  `$./build`
+In main dir execute command:  
+`$./build`
 
 
 ***To Run Component***
