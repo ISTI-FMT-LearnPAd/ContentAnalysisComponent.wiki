@@ -3,12 +3,12 @@
 * Maven 3.3 or highter
 * git
 
-***Build***
+***To Build Component***
 
 * In main dir execute command:  `./build`
 
 
-***Run***
+***To Run Component***
 
 `cd out`
 `chmod +x start`
@@ -16,6 +16,6 @@
 `./start`
 
 
-***Stop***
+***To Stop Component***
 
 `./stop`
